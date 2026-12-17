@@ -1,0 +1,71 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #edf1ff;
+  background: #10151f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#audio-toggle {
+  position: fixed;
+  z-index: 2;
+  top: 20px;
+  left: 20px;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  place-items: center;
+  color: #fff;
+  background: rgb(0 0 0 / 45%);
+  border: 1px solid rgb(255 255 255 / 65%);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#audio-toggle:hover {
+  background: rgb(0 0 0 / 70%);
+}
+
+#audio-toggle:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+#audio-toggle svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+#audio-toggle.is-muted .audio-waves,
+#audio-toggle:not(.is-muted) .audio-muted-mark {
+  display: none;
+}

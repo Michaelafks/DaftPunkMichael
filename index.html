@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mi primer juego con Phaser">
+    <title>Mi primer juego con Phaser</title>
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body>
+    <button
+      id="audio-toggle"
+      type="button"
+      aria-label="Silenciar audio"
+      aria-pressed="false"
+      title="Silenciar audio"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M11 5 6 9H3v6h3l8 4V5Z"></path>
+        <path class="audio-waves" d="M16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"></path>
+        <path class="audio-muted-mark" d="m16 9 5 6m0-6-5 6"></path>
+      </svg>
+    </button>
+    <div id="game" aria-label="Área del juego"></div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@4.2.1/dist/phaser.js"></script>
+    <script src="./src/main.js"></script>
+  </body>
+</html>
